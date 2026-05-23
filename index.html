@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     <style>
+       body{
+       background: linear-gradient(to right,royalblue,cyan,rgb(5, 5, 145));
+    }
+    input{
+        font-weight: bold;font-size: 25px;color: solid black;text-align: center;
+    }
+    .mash{
+        text-align: center;font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;font-size: 30px;color: black;
+    }
+    button{
+        padding:10px;border-radius: 5px;background-color: red;color: white;border:none;
+    }
+   
+    .mash h1{
+        color: black;font-size: 50px;
+    }
+    label{
+        color: black;
+    }
+    .mash img{
+         width:400px;  position: absolute;top: 250px;left: 40px;box-shadow: 2px 2px 20px black;
+    }
+    </style>
+</head>
+<body>
+     <div class="mash">
+    <h1> Days Convertor</h1>
+     <h2>Age To  Days Convertor</h2><br><br>
+    <label>Value:</label>
+    <input type="number" id="money" placeholder="Enter  Your  Age">
+    <button id="shower" onclick="showdata()">convertor</button>
+    <img src="age.jpeg">
+     <p>Welcome To Convertor</p>  
+        <p>Enter Your Age And Click Convert Button.</p> 
+   
+    <p id="result"></p>
+    </div>
+    <script>
+        function showdata(){
+            let Age=document.getElementById("money").value;
+            let Days=Age*365;
+            document.getElementById("result").innerHTML=Days+"Days";
+        }
+    </script>
+</body>
+</html>
